@@ -50,14 +50,14 @@ field testing, and technical documentation.
 
 ### Selected Work
 
-| Project | Role | Key Technologies |
-| --- | --- | --- |
-| LLM tennis coaching application | Backend / Cloud / Application | GCP, Flutter, LLM, video upload |
-| Healthcare application with Galaxy Watch | Application / Backend / Cloud | Wearable data, data visualization |
-| Large-scale e-commerce platform | Cloud / Backend / Infrastructure | Azure, Terraform, Kubernetes, Elastic Cloud |
-| LINE-integrated web applications | Software / Bridge SE / Cloud | AWS, Cognito, DynamoDB, CloudFront, WAF |
-| Local 5G robotics PoC | Robotics / Cloud Integration | ROS, local 5G, web UI |
-| Autonomous forklift / remote control system | Robotics Software | ROS, LiDAR, camera, field testing |
+| Project | Technologies |
+| --- | --- |
+| AI-powered video feedback application | GCP, Flutter, LLM, video upload |
+| Healthcare application with Galaxy Watch | Wearable data, data visualization |
+| Large-scale e-commerce platform | Azure, Terraform, Kubernetes, Elastic Cloud |
+| LINE-integrated web applications | AWS, Cognito, DynamoDB, CloudFront, WAF |
+| Local 5G robotics PoC | ROS, local 5G, web UI |
+| Autonomous forklift / remote control system | ROS, LiDAR, camera, field testing |
 
 ### Strengths
 
@@ -69,9 +69,22 @@ field testing, and technical documentation.
 
 ### Certifications
 
-- AWS Certified Solutions Architect – Professional
-- Microsoft Azure Administrator Associate (AZ-104)
-- Microsoft Azure Developer Associate (AZ-204)
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="https://images.credly.com/size/340x340/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120" alt="AWS Certified Solutions Architect – Professional"><br>
+      <sub>AWS Certified<br>Solutions Architect – Professional</sub>
+    </td>
+    <td align="center" width="220">
+      <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="120" alt="Microsoft Certified: Azure Administrator Associate"><br>
+      <sub>Azure Administrator Associate<br>(AZ-104)</sub>
+    </td>
+    <td align="center" width="220">
+      <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="120" alt="Microsoft Certified: Azure Developer Associate"><br>
+      <sub>Azure Developer Associate<br>(AZ-204)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
